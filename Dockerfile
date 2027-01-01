@@ -10,9 +10,11 @@ ENV CLAMAV_GRPC_PORT=9000
 ENV CLAMAV_SOCKET=/var/run/clamav/clamd.ctl
 
 # Install required packages.
-# The brotli-libs and busybox-binsh constraints are floors: they upgrade older
-# copies already present in the base image (CVE-2026-111497 fixed in
-# brotli-libs 1.2.1-r0; busybox-binsh CVEs fixed in 1.38.0-r13).
+# The brotli-libs constraint is a floor: it upgrades an older brotli-libs
+# already present in the base image (CVE-2026-111497, fixed in 1.2.1-r0).
+# The busybox and busybox-binsh constraints are floors too: they upgrade older
+# copies already present in the base image (CVE-2026-124747, CVE-2026-38753,
+# CVE-2026-38755, CVE-2025-60876; the highest fix is 1.38.0-r13).
 RUN apk add --no-cache \
     supervisor \
     clamav \
@@ -20,6 +22,7 @@ RUN apk add --no-cache \
     dcron \
     ca-certificates \
     "brotli-libs>=1.2.1-r0" \
+    "busybox>=1.38.0-r13" \
     "busybox-binsh>=1.38.0-r13"
 
 # Create clamav-api user and group
