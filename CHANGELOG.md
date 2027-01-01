@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.3](https://github.com/DevHatRo/ClamAV-API/compare/v2.0.2...v2.0.3) (2027-01-01)
+
+
+### Bug Fixes
+
+* **docker:** require busybox 1.38.0-r13 or newer ([9d35c03](https://github.com/DevHatRo/ClamAV-API/commit/9d35c03258f286ddbeb0f0907e4b75f23e39575c))
+* **docker:** require busybox-binsh 1.38.0-r13 or newer ([ba712ef](https://github.com/DevHatRo/ClamAV-API/commit/ba712ef2ff929ad3f6c8ae1fc2587f4282bc80a8))
+
 ## [2.0.2](https://github.com/DevHatRo/ClamAV-API/compare/v2.0.1...v2.0.2) (2027-01-01)
 
 
