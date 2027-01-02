@@ -15,6 +15,9 @@ ENV CLAMAV_SOCKET=/var/run/clamav/clamd.ctl
 # The busybox and busybox-binsh constraints are floors too: they upgrade older
 # copies already present in the base image (CVE-2026-124747, CVE-2026-38753,
 # CVE-2026-38755, CVE-2025-60876; the highest fix is 1.38.0-r13).
+# The ssl_client constraint is a floor too: it upgrades the older copy already
+# present in the base image (CVE-2026-124747, CVE-2026-38753, CVE-2026-38755,
+# CVE-2025-60876; the highest fix is 1.38.0-r13).
 RUN apk add --no-cache \
     supervisor \
     clamav \
@@ -23,7 +26,8 @@ RUN apk add --no-cache \
     ca-certificates \
     "brotli-libs>=1.2.1-r0" \
     "busybox>=1.38.0-r13" \
-    "busybox-binsh>=1.38.0-r13"
+    "busybox-binsh>=1.38.0-r13" \
+    "ssl_client>=1.38.0-r13"
 
 # Create clamav-api user and group
 RUN addgroup -S clamav-api && \
