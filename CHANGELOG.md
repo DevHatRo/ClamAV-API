@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.4](https://github.com/DevHatRo/ClamAV-API/compare/v2.0.3...v2.0.4) (2027-01-02)
+
+
+### Bug Fixes
+
+* **docker:** require ssl_client 1.38.0-r13 or newer ([3b4ca70](https://github.com/DevHatRo/ClamAV-API/commit/3b4ca70f56b99c1eb8d5404e9874fdb5aa088064))
+
 ## [2.0.3](https://github.com/DevHatRo/ClamAV-API/compare/v2.0.2...v2.0.3) (2027-01-01)
 
 
